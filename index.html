@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f766e">
+<meta name="description" content="وب‌سایت افسانه ناصری، مشاور کودک، نوجوان و خانواده؛ خدمات مشاوره، کارگاه‌های آموزشی و مطالب کاربردی برای والدین و مدارس.">
+<title>افسانه ناصری | مشاور کودک، نوجوان و خانواده</title>
+<style>
+:root{--teal:#0f766e;--teal2:#0d9488;--deep:#134e4a;--mint:#e8f7f3;--cream:#fbfaf6;--ink:#243b3a;--muted:#647574;--line:#d8e9e4;--white:#fff;--gold:#eabf58;--shadow:0 12px 35px rgba(19,78,74,.08);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.9}
+a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.head{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:900;color:var(--teal);font-size:19px;white-space:nowrap}.brand span{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:12px;background:var(--mint);margin-left:7px}
+nav{display:flex;gap:7px;align-items:center;flex-wrap:wrap}nav a{font-size:13px;font-weight:700;padding:8px 11px;border-radius:10px;color:var(--deep)}nav a:hover,nav a.active{background:var(--mint);color:var(--teal)}
+.menu{display:none;border:1px solid var(--line);background:white;border-radius:10px;padding:7px 12px;color:var(--teal)}
+.hero{padding:68px 0 58px;background:radial-gradient(circle at 12% 15%,#d7f2e9 0,transparent 28%),linear-gradient(135deg,#f1fbf7,#fffaf0)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+.kicker{display:inline-block;background:#d9f3eb;color:var(--teal);font-weight:800;padding:5px 13px;border-radius:30px;font-size:13px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.55;color:var(--deep);margin:15px 0}
+.hero p{font-size:17px;color:var(--muted);max-width:650px;margin:0 0 24px}
+.hero-art{min-height:285px;border-radius:34px;background:linear-gradient(145deg,#bce9dc,#e8f6ef 55%,#f8e9c7);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.hero-art .symbol{font-size:105px;filter:drop-shadow(0 10px 8px #699c8b55)}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:2px solid #fff9;border-radius:50%;width:240px;height:240px}
+.hero-art:after{width:320px;height:320px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:13px;padding:11px 20px;font-weight:800;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px)}.primary{background:var(--teal);color:white;box-shadow:0 7px 18px #0f766e30}.secondary{border:1px solid var(--teal);color:var(--teal);background:white}
+section{padding:54px 0}.section-head{text-align:center;margin-bottom:28px}.section-head h2{color:var(--deep);font-size:27px;margin:0 0 5px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:23px;box-shadow:var(--shadow)}
+.icon{width:48px;height:48px;display:grid;place-items:center;background:var(--mint);border-radius:15px;font-size:24px;margin-bottom:12px}
+.card h3{margin:0 0 7px;color:var(--teal);font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+.band{background:var(--deep);color:white;border-radius:28px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.band h2{margin:0 0 5px;font-size:23px}.band p{margin:0;color:#d4e8e3}.band .btn{background:#f4d17c;color:#3b4a39;white-space:nowrap}
+.about{display:grid;grid-template-columns:.75fr 1.25fr;gap:24px;align-items:stretch}
+.about-box{background:var(--mint);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;justify-content:center}
+.about-box strong{font-size:23px;color:var(--teal)}
+.about-text{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.tag{background:#f2f7f5;border:1px solid var(--line);padding:5px 11px;border-radius:30px;font-size:12px;color:var(--deep)}
+.content-page{min-height:55vh;padding:48px 0}.page-title{text-align:center;margin-bottom:30px}.page-title h1{font-size:30px;margin:0;color:var(--deep)}.page-title p{color:var(--muted)}
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.note{background:#fff8e7;border:1px solid #f2e2b9;border-radius:14px;padding:15px;color:#6b5b36;font-size:13px;margin-top:20px}
+.contact-panel{max-width:720px;margin:auto;background:white;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);text-align:center}
+.contact-panel p{color:var(--muted)}
+footer{background:#eaf5f1;border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--muted);font-size:13px}
+footer strong{color:var(--deep)}.footer-links{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin:12px}
+.small{font-size:12px;color:var(--muted)}
+@media(max-width:800px){.hero-grid,.about{grid-template-columns:1fr}.hero-art{min-height:190px}.cards{grid-template-columns:1fr 1fr}.head{padding:12px 0}.menu{display:block}nav{display:none;width:100%;padding-bottom:12px}nav.open{display:flex}.head{flex-wrap:wrap}.band{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.cards,.article-list{grid-template-columns:1fr}.hero{padding:42px 0}.hero p{font-size:15px}.band{padding:23px}.section{padding:40px 0}.brand{font-size:16px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap head">
+  <a class="brand" href="#home"><span>🌿</span> افسانه ناصری</a>
+  <button class="menu" id="menuBtn" aria-label="باز کردن منو">☰ فهرست</button>
+  <nav id="nav">
+   <a href="#home">خانه</a><a href="#services">خدمات</a><a href="#workshops">کارگاه‌ها</a><a href="#articles">مطالب آموزشی</a><a href="#about">درباره من</a><a href="#contact">ارتباط و رزرو</a>
+  </nav>
+ </div>
+</header>
+<main id="main">
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="kicker">مشاوره کودک، نوجوان و خانواده</span>
+   <h1>برای رابطه‌ای آرام‌تر و رشد سالم‌تر فرزندتان</h1>
+   <p>من افسانه ناصری هستم؛ مشاور کودک، نوجوان و خانواده و مشاور مدارس. در این وب‌سایت می‌توانید با خدمات مشاوره، کارگاه‌های آموزشی و مطالب کاربردی برای والدین و مدرسه آشنا شوید.</p>
+   <div class="actions"><a class="btn primary" href="#contact">درخواست نوبت مشاوره</a><a class="btn secondary" href="#workshops">مشاهده کارگاه‌ها</a></div>
+  </div>
+  <div class="hero-art" aria-label="نماد رشد و آرامش"><div class="symbol">🌱</div></div>
+ </div>
+</section>
+<section id="services">
+ <div class="wrap">
+  <div class="section-head"><h2>خدمات مشاوره</h2><p>همراهی تخصصی متناسب با نیاز فرزند و خانواده</p></div>
+  <div class="cards">
+   <article class="card"><div class="icon">🧒</div><h3>مشاوره کودک و نوجوان</h3><p>بررسی و کمک به مدیریت اضطراب، خشم، مشکلات رفتاری، ارتباط با همسالان، اعتمادبه‌نفس و چالش‌های دوره رشد.</p></article>
+   <article class="card"><div class="icon">👨‍👩‍👧</div><h3>مشاوره والدین و خانواده</h3><p>آموزش مهارت‌های فرزندپروری، بهبود گفت‌وگو، مدیریت تعارض‌ها و پیدا کردن راهکارهای قابل اجرا در خانه.</p></article>
+   <article class="card"><div class="icon">📚</div><h3>مشاوره تحصیلی و مدرسه</h3><p>کمک به انگیزه و برنامه‌ریزی تحصیلی، مهارت‌های مطالعه، سازگاری با مدرسه و هدایت تحصیلی.</p></article>
+  </div>
+ </div>
+</section>
+<section id="about">
+ <div class="wrap about">
+  <div class="about-box"><strong>افسانه ناصری</strong><span>مشاور کودک، نوجوان و خانواده</span><span class="small">کارشناسی ارشد مشاوره خانواده</span></div>
+  <div class="about-text"><h2 style="margin-top:0;color:var(--deep)">درباره من</h2><p>در کار مشاوره، تلاش می‌کنم مسائل رشدی، هیجانی، رفتاری و تحصیلی فرزندان را با نگاه علمی و متناسب با شرایط هر خانواده بررسی کنم. آموزش والدین و همکاری با مدرسه، بخش مهمی از این مسیر است.</p><div class="tags"><span class="tag">مشاوره کودک و نوجوان</span><span class="tag">آموزش والدین</span><span class="tag">مشاوره مدرسه</span><span class="tag">کارگاه‌های آموزشی</span></div></div>
+ </div>
+</section>
+<section id="workshops">
+ <div class="wrap">
+  <div class="section-head"><h2>کارگاه‌ها و دوره‌های آموزشی</h2><p>برای والدین، معلمان و فعالان حوزه کودک و نوجوان</p></div>
+  <div class="cards">
+   <article class="card"><div class="icon">💚</div><h3>فرزندپروری و ارتباط مؤثر</h3><p>شناخت نیازهای هیجانی فرزند، گفت‌وگوی مؤثر و مدیریت رفتارهای چالش‌برانگیز.</p></article>
+   <article class="card"><div class="icon">🧠</div><h3>تاب‌آوری و مدیریت اضطراب</h3><p>تمرین راهکارهای آرام‌سازی، مدیریت افکار نگران‌کننده و برداشتن قدم‌های عملی.</p></article>
+   <article class="card"><div class="icon">🏫</div><h3>مهارت‌های معلمی و مشاوره مدرسه</h3><p>آموزش مهارت‌های ارتباطی، مدیریت کلاس و مواجهه سازنده با چالش‌های دانش‌آموزان.</p></article>
+  </div>
+  <div class="note">زمان برگزاری، هزینه و شیوه ثبت‌نام هر کارگاه از طریق کانال اطلاع‌رسانی اعلام می‌شود.</div>
+ </div>
+</section>
+<section id="articles">
+ <div class="wrap">
+  <div class="section-head"><h2>مطالب آموزشی</h2><p>نکته‌های کوتاه و کاربردی برای خانه و مدرسه</p></div>
+  <div class="article-list">
+   <article class="card"><h3>وقتی فرزندم زود عصبانی می‌شود، چه کنم؟</h3><p>اول به نشانه‌های اولیه خشم توجه کنید. در اوج عصبانیت بحث و نصیحت را کنار بگذارید؛ بعد از آرام‌شدن، درباره اتفاق و راه جایگزین صحبت کنید.</p></article>
+   <article class="card"><h3>چطور به فرزندم کمک کنم از خودش دفاع کند؟</h3><p>جمله‌های کوتاه و روشن را در خانه تمرین کنید؛ مثل «این حرفت ناراحتم کرد»، «لطفاً متوقفش کن» و «من کمک می‌خواهم».</p></article>
+   <article class="card"><h3>اضطراب امتحان را چطور مدیریت کنیم؟</h3><p>برنامه را به بخش‌های کوچک تقسیم کنید، مرورهای کوتاه داشته باشید و خواب و استراحت را قربانی مطالعه نکنید.</p></article>
+   <article class="card"><h3>در آموزش مجازی، از فرسودگی جلوگیری کنیم</h3><p>زمان مشخص برای شروع و پایان درس، استراحت‌های کوتاه و فاصله‌گرفتن از صفحه‌نمایش به حفظ تمرکز کمک می‌کند.</p></article>
+  </div>
+ </div>
+</section>
+<section>
+ <div class="wrap band"><div><h2>برای دریافت مطالب و اطلاع از برنامه‌ها</h2><p>به کانال آموزشی «از نو با مشاور» بپیوندید.</p></div><a class="btn" href="https://eitaa.com/azno_moshaver" target="_blank" rel="noopener">ورود به کانال ایتا</a></div>
+</section>
+<section id="contact">
+ <div class="wrap">
+  <div class="page-title"><h1>ارتباط و درخواست نوبت</h1><p>برای هماهنگی مشاوره، از راه ارتباطی زیر پیام بدهید.</p></div>
+  <div class="contact-panel">
+   <div class="icon" style="margin:0 auto 12px">💬</div>
+   <h2 style="color:var(--teal);margin:0">درخواست نوبت مشاوره</h2>
+   <p>برای هماهنگی زمان و دریافت اطلاعات جلسات حضوری یا تلفنی، از طریق ایتا پیام ارسال کنید.</p>
+   <a class="btn primary" href="https://eitaa.com/A_naseri1402" target="_blank" rel="noopener">پیام به افسانه ناصری در ایتا</a>
+   <p class="small" style="margin-top:15px">لطفاً در پیام اولیه فقط نام، راه تماس و موضوع کلی درخواست را بنویسید. از ارسال اطلاعات حساس یا شرح جزئیات خصوصی در پیام‌رسان خودداری کنید.</p>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><strong>افسانه ناصری | مشاور کودک، نوجوان و خانواده</strong><div class="footer-links"><a href="https://eitaa.com/azno_moshaver" target="_blank" rel="noopener">کانال ایتا</a><a href="https://eitaa.com/A_naseri1402" target="_blank" rel="noopener">ارتباط و رزرو</a></div><span>© تمامی حقوق این وب‌سایت محفوظ است.</span></div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+function setActive(){const hash=location.hash||'#home';nav.querySelectorAll('a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')===hash));}
+window.addEventListener('hashchange',setActive);setActive();
+</script>
+</body>
+</html>
